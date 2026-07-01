@@ -1,0 +1,49 @@
+# requirements-pinned.txt
+# =============================================================================
+# Pinned dependency set for the TrustDev replication artifact (ICSE 2027).
+#
+# These versions are tested-compatible. The pylint/astroid pair is pinned
+# TOGETHER and deliberately: pylint 4.x requires astroid>=4.0, while pylint
+# 3.3.x requires astroid 3.3.x. Mixing them produces:
+#     "trustdev requires astroid==X, but you have astroid Y which is incompatible"
+# Pinning both to the 3.3 line avoids this entirely.
+#
+# Install into a fresh virtual environment:
+#     python -m venv .venv
+#     .venv/bin/activate          (Linux/macOS)
+#     .venv\Scripts\activate      (Windows)
+#     pip install -r requirements-pinned.txt
+#     pip install -e .
+# =============================================================================
+
+# ── Core numerical / data ──────────────────────────────────────────────────
+numpy>=1.24,<2.0           # 1.26.x recommended; 2.x works but changes some warnings
+scipy>=1.10,<2.0
+pandas>=2.0,<3.0
+scikit-learn>=1.4,<2.0
+
+# ── Statistics ──────────────────────────────────────────────────────────────
+statsmodels>=0.14,<0.15
+pingouin>=0.5,<0.7
+
+# ── Static-analysis baselines (RQ1) ─────────────────────────────────────────
+# pylint and astroid are pinned TOGETHER — do not bump one without the other.
+pylint==3.3.6
+astroid==3.3.9
+bandit>=1.7,<2.0
+radon>=6.0,<7.0
+
+# ── Visualization ───────────────────────────────────────────────────────────
+matplotlib>=3.7,<4.0
+
+# ── CLI / utilities ─────────────────────────────────────────────────────────
+click>=8.0,<9.0
+loguru>=0.6,<1.0
+
+# ── LLM annotation (only needed to RE-COLLECT data; not for replication) ────
+# The released TRAB dataset is pre-annotated, so this is optional for
+# reproducing our results. Required only if you run scripts/collect_trab_dataset.py.
+anthropic>=0.40
+
+# ── Testing ─────────────────────────────────────────────────────────────────
+pytest>=7.0,<9.0

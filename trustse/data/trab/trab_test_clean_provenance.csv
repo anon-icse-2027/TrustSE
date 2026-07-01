@@ -1,0 +1,300 @@
+snippet_id,decision,tier,reason
+TRAB-000002,drop,B,"manual false positive — n copilot mentioned as a generated config file, not authorship"
+TRAB-000004,drop,B,"manual false positive — copilot only in 'copilot-instructions.md' config file, not authorship"
+TRAB-000005,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000008,drop,B,"manual false positive — 'copilot' is part of template name (copilot-autonomous-template via copier), not authorship; commit deletes code + regenerates scaffolding"
+TRAB-000010,drop,B,"manual false positive — 'copilot' is part of template name (copilot-autonomous-template via copier), not authorship; commit deletes code + regenerates scaffolding"
+TRAB-000011,drop,B,"manual false positive — 'copilot' is part of template name (copilot-autonomous-template via copier), not authorship; commit deletes code + regenerates scaffolding"
+TRAB-000015,drop,B,"manual false positive — 'copilot' is part of template name (copilot-autonomous-template via copier), not authorship; commit deletes code + regenerates scaffolding"
+TRAB-000019,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000020,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000021,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000023,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000025,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000028,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000030,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000031,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000036,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000037,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000039,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000040,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000041,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000042,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000043,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000044,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000049,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000052,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000053,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000056,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000057,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000058,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000059,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000060,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000061,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000062,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000065,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000066,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000068,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000073,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000074,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000076,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000083,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000089,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000094,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000100,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000103,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000104,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000108,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000109,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000110,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000112,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000115,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000122,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000125,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000126,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000127,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000128,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000129,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000131,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000136,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000137,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000140,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000141,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000144,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000145,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000146,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000147,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000148,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000149,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000153,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000155,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000159,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000161,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000162,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000163,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000166,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000167,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000168,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000171,drop,B,"manual false positive — 'per copilot review' = ai reviewed the pr and flagged an edge case, human wrote the fix; not authorship"
+TRAB-000172,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000173,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000175,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000178,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000180,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000181,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000183,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000189,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000190,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000192,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000193,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000194,drop,unresolved,404 — provenance could not be verified
+TRAB-000195,drop,unresolved,404 — provenance could not be verified
+TRAB-000196,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000197,drop,B,"manual false positive — 'address copilot feedback on pr' = review feedback (listed alongside human reviewer henrik), human wrote the code; not authorship"
+TRAB-000201,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000202,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000205,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000208,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000209,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000211,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000213,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000221,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000222,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000223,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000227,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000228,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000230,drop,B,"manual false positive — ai tools (opus subagents/qodo/codex/copilot) all in reviewer role - flagged findings, human curated and wrote fixes; parentheticals credit which reviewer caught each item"
+TRAB-000231,drop,B,"manual false positive — ai tools (opus subagents/qodo/codex/copilot) all in reviewer role - flagged findings, human curated and wrote fixes; parentheticals credit which reviewer caught each item"
+TRAB-000233,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000235,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000236,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000238,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000240,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000242,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000246,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000253,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000256,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000258,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000259,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000261,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000262,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000263,drop,B,"manual false positive — 'di-copilot' is a benchmark/fixture name (profiling target compared against cgc-fork), not authorship; 'copilot' is part of the corpus name"
+TRAB-000264,drop,B,"manual false positive — 'di-copilot' is a benchmark/fixture name (profiling target compared against cgc-fork), not authorship; 'copilot' is part of the corpus name"
+TRAB-000265,drop,B,"manual false positive — 'di-copilot' is a benchmark/fixture name (profiling target compared against cgc-fork), not authorship; 'copilot' is part of the corpus name"
+TRAB-000266,drop,B,"manual false positive — copilot appears as 'copilot review comment' + 'copilot-setup-steps.yml' config file; co-author trailer is a human (example user), not ai; not authorship"
+TRAB-000269,drop,B,"manual false positive — 'address pr #3 copilot review comments' = copilot review feature flagged issues, human wrote the fixes; not authorship"
+TRAB-000272,drop,B,"manual false positive — 'copilot' is one of 11 ai-client install targets (cursor/copilot/gemini/...) in this skill-installer tool; integration target, not authorship"
+TRAB-000273,drop,B,"manual false positive — 'copilot' is one of 11 ai-client install targets (cursor/copilot/gemini/...) in this skill-installer tool; integration target, not authorship"
+TRAB-000277,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000280,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000288,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000292,drop,B,"manual false positive — entire feature ingests copilot usage metrics (telemetry about copilot use) into port; copilot is the data subject, not the author"
+TRAB-000298,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000299,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000300,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000301,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000302,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000304,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000305,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000306,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000307,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000309,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000310,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000311,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000314,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000319,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000320,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000322,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000323,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000324,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000325,keep,B,manually confirmed AI-authored — github copilot coding agent authored this pr - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; genuine ai authorship
+TRAB-000330,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000331,drop,B,manual false positive — 'fix reviewer findings'; copilot is one of the install-target clients (cline/copilot/gemini); no coding-agent markers; not authorship
+TRAB-000334,drop,B,manual false positive — copilot/copilot-instructions.md is one of 12 client doc files; new linter rule implemented by human; no coding-agent markers; not authorship
+TRAB-000337,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000338,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000340,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000342,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000343,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000344,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000349,drop,B,"manual false positive — copilot appears only as competitor comparison ('replaces github copilot'); commit style looks ai-generated (emoji/marketing tone) but no provenance evidence (no trailer, no agent marker, no 'generated by'); cannot confirm authorship from style alone - conservative 0"
+TRAB-000350,drop,B,"manual false positive — copilot appears only as competitor comparison ('replaces github copilot'); commit style looks ai-generated (emoji/marketing tone) but no provenance evidence (no trailer, no agent marker, no 'generated by'); cannot confirm authorship from style alone - conservative 0"
+TRAB-000352,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000355,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000359,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000361,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000362,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000364,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000365,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000367,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000370,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000373,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000374,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000375,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000378,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000379,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000380,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000382,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000385,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000386,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000387,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000388,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000389,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000391,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000392,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000393,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000394,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000397,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000398,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000399,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000400,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000401,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000403,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000404,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000405,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000406,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000407,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000410,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000412,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000413,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000415,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000416,drop,B,manual false positive — copilot is one of 12 client skill-file targets; human implementing typescript support; no coding-agent markers; not authorship
+TRAB-000417,drop,B,manual false positive — copilot is one of 12 client skill-file targets; human implementing typescript support; no coding-agent markers; not authorship
+TRAB-000418,drop,B,manual false positive — copilot is one of 12 client skill-file targets; human implementing typescript support; no coding-agent markers; not authorship
+TRAB-000420,drop,B,manual false positive — copilot is one of 12 client skill-file targets; human implementing typescript support; no coding-agent markers; not authorship
+TRAB-000422,drop,B,manual false positive — copilot is one of 12 client skill-file targets; human implementing typescript support; no coding-agent markers; not authorship
+TRAB-000423,drop,B,manual false positive — copilot is one of 12 client skill-file targets; human implementing typescript support; no coding-agent markers; not authorship
+TRAB-000425,drop,B,"manual false positive — repo orchestrates copilot in an sdlc workflow; 'copilot' is the subject being automated, not the author; commits are human debugging (yaml fixes, token auth, endpoint corrections, nameerror fixes); no coding-agent markers; not authorship"
+TRAB-000426,drop,B,"manual false positive — repo orchestrates copilot in an sdlc workflow; 'copilot' is the subject being automated, not the author; commits are human debugging (yaml fixes, token auth, endpoint corrections, nameerror fixes); no coding-agent markers; not authorship"
+TRAB-000427,drop,B,"manual false positive — repo orchestrates copilot in an sdlc workflow; 'copilot' is the subject being automated, not the author; commits are human debugging (yaml fixes, token auth, endpoint corrections, nameerror fixes); no coding-agent markers; not authorship"
+TRAB-000430,keep,A,co-author trailer: co-authored-by: github copilot
+TRAB-000433,keep,A,co-author trailer: co-authored-by: github copilot
+TRAB-000434,keep,A,co-author trailer: co-authored-by: github copilot
+TRAB-000435,keep,A,co-author trailer: co-authored-by: github copilot
+TRAB-000436,keep,A,co-author trailer: co-authored-by: github copilot
+TRAB-000438,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000440,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000441,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000442,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000446,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000447,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000451,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000452,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000453,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000456,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000457,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000458,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000459,keep,B,"manually confirmed AI-authored — authored by claude code - commit ends with claude.ai/code/session link (claude's coding-agent marker, analogous to copilot 'created from chat'); genuine ai authorship despite 'github copilot' appearing only as a competitor comparison"
+TRAB-000466,drop,B,"manual false positive — copilot listed only as a competitor tool (alongside sourcegraph, grep.app); no coding-agent markers/session link/trailer; dense human engineering with first-person design reasoning; not authorship"
+TRAB-000468,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000469,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000470,keep,A,co-author trailer: co-authored-by: claude
+TRAB-000471,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000472,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000473,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000475,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000478,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000479,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000480,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000481,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000482,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000483,keep,B,manually confirmed AI-authored — github copilot coding agent authored - 'this pull request was created from copilot chat' + embedded original prompt + coding-agent suffix markers; entire ~3000-line implementation agent-generated; genuine ai authorship
+TRAB-000484,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000485,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000486,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000487,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000488,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000490,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000491,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000493,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000498,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000501,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000502,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000504,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000505,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000506,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000507,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000510,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000516,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000517,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000520,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000522,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000524,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000525,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000530,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000532,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000534,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000535,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000538,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000539,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000541,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000542,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000543,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000544,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000546,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000550,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000555,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000556,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000557,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000561,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000565,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000566,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000568,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000570,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000571,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000573,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000574,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000575,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000577,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000579,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000583,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000584,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000586,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000587,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000589,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000591,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000593,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000594,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000595,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000596,keep,A,co-author trailer: co-authored-by: copilot
+TRAB-000597,keep,A,co-author trailer: co-authored-by: copilot

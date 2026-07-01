@@ -1,0 +1,59 @@
+# TrustDev — development environment requirements
+# Install with:  pip install -r requirements.txt
+#
+# Uses >= to avoid version conflicts while still ensuring a working baseline.
+# For a byte-for-byte reproducible environment run:
+#   pip install -r requirements.txt && pip freeze > requirements-frozen.txt
+# and distribute requirements-frozen.txt with the replication package.
+
+# ── Core scientific ────────────────────────────────────────────────────────
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.4.1
+
+# ── Code analysis ─────────────────────────────────────────────────────────
+astroid>=3.0
+pyflakes>=3.0
+radon>=5.1
+bandit>=1.7
+pygments>=2.14
+
+# ── NLP / embeddings (optional; needed only for D2 embedding mode) ────────
+sentence-transformers>=2.6
+transformers>=4.35
+torch>=2.0
+
+# ── LLM API clients ───────────────────────────────────────────────────────
+# anthropic 0.40+ fixes the httpx 0.28 "proxies" incompatibility.
+anthropic>=0.40.0
+openai>=1.14
+httpx>=0.28.0
+
+# ── Statistical testing ───────────────────────────────────────────────────
+pingouin>=0.5
+statsmodels>=0.14
+cliffs-delta>=1.0
+
+# ── Dataset / repo mining ─────────────────────────────────────────────────
+gitpython>=3.1
+requests>=2.28
+tqdm>=4.64
+
+# ── Testing ───────────────────────────────────────────────────────────────
+pytest>=7.0
+pytest-cov>=4.0
+hypothesis>=6.0
+
+# ── Visualization ─────────────────────────────────────────────────────────
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.0
+
+# ── CLI / config / logging ────────────────────────────────────────────────
+loguru>=0.6
+pyyaml>=6.0
+python-dotenv>=1.0
+click>=8.0
+rich>=13.0
+joblib>=1.2
